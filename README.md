@@ -2,6 +2,10 @@
 
 Neovim support for the [REXX programming language](https://github.com/navicore/patch-rexx).
 
+**Home Code Repository** is at [git.navicore.tech](https://git.navicore.tech/navicore/patch-rexx.nvim)
+
+**PRs and issues** welcome at the [GitHub mirror](https://github.com/navicore/patch-rexx.nvim)
+
 ## Features
 
 - **Syntax highlighting** - Keywords, built-in functions, strings, comments, labels
